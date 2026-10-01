@@ -83,6 +83,7 @@ import Reviews from "@/pages/Reviews";
 import AdminNotificationsPage from "@/pages/admin/notifications/NotificationsPage";
 import StudentNotificationsPage from "@/pages/student/NotificationsPage";
 import Campaign from "@/pages/admin/campaign/Campaign";
+import ReadinessCheck from "@/pages/ReadinessCheck";
 import ScrollToTop from "./components/ScrollToTop";
 
 const queryClient = new QueryClient();
@@ -139,6 +140,7 @@ function App() {
                 <Route path="careers" element={<Careers />} />
                 <Route path="careers/:slug" element={<CareerDetails />} />
                 <Route path="reviews" element={<Reviews />} />
+                <Route path="readiness-check" element={<ReadinessCheck />} />
                 <Route path="staff/:id" element={<StaffProfile />} />
                 <Route path="pages/:slug" element={<PageView />} />
               </Route>

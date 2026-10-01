@@ -108,6 +108,7 @@ const Navigation = () => {
     { name: "Find a Course", path: "/courses" },
     { name: "Destinations", path: "/destinations", hasMegaMenu: true },
     { name: "Services", path: "/services", hasMegaMenu: true },
+    { name: "Eligibility Check", path: "/readiness-check" },
   ];
 
   const secondaryMenuItems = [
