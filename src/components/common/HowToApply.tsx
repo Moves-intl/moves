@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Search, Filter, Heart, MessageCircle, Rocket, ArrowRight, Sparkles, X } from "lucide-react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 
-export default function HowToApply() {
+export default function HowToApply({ feedbackPopup = true }: { feedbackPopup?: boolean }) {
   const [showFeedback, setShowFeedback] = useState(false);
   const [hasShownFeedback, setHasShownFeedback] = useState(false);
   const [feedbackLoaded, setFeedbackLoaded] = useState(false);
@@ -15,7 +15,7 @@ export default function HowToApply() {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setShowFeedback(true);
+          if (feedbackPopup) setShowFeedback(true);
           setHasShownFeedback(true);
           observer.disconnect();
         }

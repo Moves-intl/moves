@@ -36,7 +36,8 @@ const Home = () => {
       </div>
 
       {/* How to Apply - New 4-step section */}
-      <HowToApply />
+      {/* Feedback popup hidden on home for now; remove feedbackPopup={false} to show it again */}
+      <HowToApply feedbackPopup={false} />
 
       <div className="bg-white">
         <CountryCards />
