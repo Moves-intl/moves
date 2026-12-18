@@ -1,16 +1,12 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Study in the UK from Nepal | Moves International</title>
 <link rel="icon" type="image/png" href="/study-in-uk/favicon.png?v=2">
-<link rel="stylesheet" href="/study-in-uk/style.css">
-<header><nav class=wrap><a class=brand href="/" aria-label="Moves International home"><img src="/study-in-uk/moves.webp" alt="Moves International — Moves That Matter" width="1348" height="713"></a><div class=links id=links><a href=#study>Study options</a><a href=#cost>Costs</a><a href=#funds>Visa funds</a><a href=#process>Documents</a><a href=#faq>FAQs</a></div><a class=btn href=#consult>Free counselling</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></nav></header>
-<main><div class=hero><div class="wrap row"><div class=copy>
-<div class=tag><svg width=32 height=20 viewBox="0 0 60 36"><path fill="#123888" d="M0 0h60v36H0z"/><path stroke="white" stroke-width="7" d="M0 0l60 36M0 36L60 0"/><path stroke="#dc193d" stroke-width="3" d="M0 0l60 36M0 36L60 0"/><path stroke="white" stroke-width="12" d="M30 0v36M0 18h60"/><path stroke="#dc193d" stroke-width="7" d="M30 0v36M0 18h60"/></svg>NEPAL TO THE UK</div>
-<h1>Study in the UK<br><em>from Nepal<svg viewBox="0 0 420 18" preserveAspectRatio="none" aria-hidden="true"><path d="M2 16Q155 -9 418 10Q230 5 2 18Z" fill="#fb8600"/></svg></em></h1>
-<p>Compare courses, plan your budget and find out whether you can apply without IELTS. Get personal guidance from a Moves International counsellor.</p>
-<div class=buttons><a class=btn href=#consult>Free counselling</a><a href=#study>Explore courses ↓</a></div>
-<a class=ielts href=#english>Check options without IELTS</a></div>
-<figure><img class=photo src="/study-in-uk/hero.webp" alt="Student with books on Westminster Bridge in London" fetchpriority=high>
-<svg class=arc viewBox="0 0 160 115" aria-hidden="true"><path d="M4 5Q95 15 144 107" stroke="currentColor" stroke-width="2" stroke-dasharray="5 7" fill="none"/><path fill="currentColor" transform="translate(94 36) rotate(42)" d="M-20 -2H-5L-14 -23H-7L6 -3H18Q30 0 18 3H6L-7 23H-14L-5 2H-20L-25 8H-29L-26 0 -29 -8H-25Z"/></svg>
-<div class=route><div><b>KTM</b><small>Kathmandu</small></div><svg class=plane viewBox="0 0 84 28"><path d="M1 14H83" stroke="#678592" stroke-dasharray="3 3"/><path d="M29 12H40L34 1H38L46 12H54Q61 14 54 16H46L38 27H34L40 16H29L26 20H24L26 14 24 8H26Z"/></svg><div><b>LHR</b><small>London</small></div></div></figure></div></div>
+<link rel="stylesheet" href="/study-in-uk/style.css?v=2">
+<header><nav class=wrap><a class=brand href="/" aria-label="Moves International home"><img src="/study-in-uk/moves.webp" alt="Moves International — Moves That Matter" width="1348" height="713"></a><div class=links id=links><a href=#study>Study options</a><a href=#cost>Costs</a><a href=#funds>Visa funds</a><a href=#process>Documents</a><a href=#faq>FAQs</a></div><a class=btn href=#enquire>Free counselling</a><button id=menu aria-label="Toggle navigation" aria-expanded=false>☰</button></nav></header>
+<main><div class=hero><div class=wrap><div class=intro>
+<h1>Study in the UK <em>from Nepal<svg viewBox="0 0 420 18" preserveAspectRatio="none" aria-hidden="true"><path d="M2 16Q155 -9 418 10Q230 5 2 18Z" fill="#fb8600"/></svg></em></h1>
+<p>Compare courses, plan your budget and find out whether you can <a href=#english>apply without IELTS</a>.</p></div>
+<div class=scene><img class=photo src="/study-in-uk/hero.webp" alt="Student with books on Westminster Bridge in London" fetchpriority=high>
+<aside class=enquire id=enquire aria-label="Free counselling form"><div data-agents360-form="https://agent360.lovable.app/lf/e706cc46-bf9a-465b-b24c-aec0660e2801"><a class=direct href="https://agent360.lovable.app/lf/e706cc46-bf9a-465b-b24c-aec0660e2801" target="_blank" rel="noopener">Open the counselling form ↗</a></div></aside></div></div></div>
 <div class=strip><div class="wrap stats" id=stats></div></div>
 <section id=study><div class=wrap><div class=tag>Study options</div><h2>Which course is right for you?</h2><div class=grid>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8L12 3 22 8 12 13Z M2 13L12 18 22 13 M2 18L12 23 22 18"/></svg><h3>Foundation year</h3><p>After +2, consider a foundation course if you need extra subject preparation or don’t meet direct entry requirements. Check the grades needed to progress.</p></article>
@@ -65,6 +61,9 @@ estimate()
 el('process').onchange=()=>el('count').textContent=(el('bar').value=document.querySelectorAll('#process input:checked').length)+' of 15 reviewed'
 
 stats.innerHTML=[['M2 9L12 4 22 9 12 14Z M6 11v6q6 5 12 0v-6M22 9v8','3 years','Typical bachelor’s'],['M3 5Q8 3 12 6Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 6V21','1 year','Typical taught master’s'],['M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7M8 15H10M14 15H16','Sept & Jan','Common intakes'],['M12 22Q-3 7 12 2Q27 7 12 22ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0','4 nations','Across the UK']].map(([d,t,s])=>'<div class=stat><svg viewBox="0 0 24 24"><path d="'+d+'"/></svg><div><b>'+t+'</b><small>'+s+'</small></div></div>').join('')
+
+// The embed starts at 640px and only grows: start it small so it settles at the form’s real height.
+new MutationObserver((_,o)=>{const f=enquire.querySelector("iframe");if(f){f.style.minHeight=0;f.style.height="420px";o.disconnect()}}).observe(enquire,{childList:true,subtree:true})
 
 menu.onclick=()=>menu.setAttribute('aria-expanded',links.classList.toggle('open'))
 links.onclick=()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}
